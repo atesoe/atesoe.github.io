@@ -58,6 +58,7 @@ This is a list of resources I've found helpful to me while learning Japanese. (I
 ## Reading:
 * [Free Bilingual Books](http://bilinguis.com/): Has a few books that you can read in Japanese and English, side by side
 * [Satori Reader](https://www.satorireader.com/): A site full of curated content to help you read, most things are locked behind a paywall though
+* [JLPT Read](https://jlptread.com/articles): Graded Japanese stories by JLPT level (N5–N1) with furigana toggle, audio narration, click-to-lookup dictionary, and free kanji/kana/furigana tools
 
 ## Onomatopoeia:
 * [Nihongoresources](https://github.com/Pomax/nihongoresources.com/blob/master/giongo.txt): Raw text file full of Japanese onomatopoeia
